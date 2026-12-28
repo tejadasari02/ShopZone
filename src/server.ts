@@ -7,6 +7,7 @@ import connectDB from "./config/database";
 import adminAuthRoutes from "./routes/adminAuthRoutes";
 import userAuthRoutes from "./routes/userAuthRoutes";
 import categoryRoutes from "./routes/categoryRoutes";
+import productRoutes from "./routes/productRoutes";
 
 const app = express();
 
@@ -17,6 +18,7 @@ app.use(express.json());
 app.use("/api/admin", adminAuthRoutes);
 app.use("/api/user", userAuthRoutes);
 app.use("/api/categories", categoryRoutes);
+app.use("/api/products", productRoutes);
 
 const PORT = Number(process.env.PORT) || 5000;
 
